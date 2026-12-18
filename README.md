@@ -11,7 +11,7 @@ DBMS-independent wherever the installed Adminer driver exposes the required
 metadata. Actual metadata availability and type names vary between drivers, so
 support for a particular DBMS/driver should be verified in that environment.
 
-The plugin builds on the work of **dungsaga**, in particular the
+The plugin builds on the work of **[dungsaga](https://github.com/dungsaga)**, in particular the
 [`color-for-column-type.php`](https://github.com/dungsaga/adminer-plugins)
 plugin and the related
 [Adminer plugin commits by dungsaga](https://github.com/dungsaga/adminer-plugins/commits?author=dungsaga).
